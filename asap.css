@@ -1,0 +1,25 @@
+.btn:hover{
+    background: blue;
+    opacity: 60%;
+}
+
+.btn{
+    
+    transition: 400ms;
+}
+
+
+
+p{
+    
+    animation: pointdown 1000ms infinite alternate-reverse;
+}
+@keyframes pointdown{
+    0%{
+       transform: translateX(0);
+    }
+
+    100%{
+      transform: translateX(20px);
+    }
+}
